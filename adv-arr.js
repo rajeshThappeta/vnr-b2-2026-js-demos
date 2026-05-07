@@ -36,3 +36,4 @@ let result4 = marks.map((element) => {
 });
 
 console.log(result4);
+
